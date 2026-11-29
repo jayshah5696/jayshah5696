@@ -1,6 +1,4 @@
-<p align="center">
-  I build AI systems that survive contact with production.
-</p>
+
 
 <p align="center">
   Senior ML Engineer at 6sense · Forward-Deployed Engineering (FDE) · Agent evaluation · Model explainability
