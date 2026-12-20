@@ -1,11 +1,12 @@
 
 
 <p align="center">
-  Senior ML Engineer at 6sense · Forward-Deployed Engineering (FDE) · Agent evaluation · Model explainability
+  Machine learning engineer in San Francisco. Notes on what I'm building and what I'm reading are on <a href="https://jayshah.dev">jayshah.dev</a>.
 </p>
 
 <p align="center">
   <a href="https://jayshah.dev">jayshah.dev</a> ·
+  <a href="https://jayshah.dev/reads/">Reads</a> ·
   <a href="https://cv.jayshah.dev">CV</a> ·
   <a href="https://linkedin.com/in/jayshah5696">LinkedIn</a> ·
   <a href="https://huggingface.co/jayshah5696">Hugging Face</a>
